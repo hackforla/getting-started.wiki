@@ -1,0 +1,1 @@
+This is to explore the discipline of Visual Design and how it intersects with software development
