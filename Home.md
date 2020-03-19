@@ -1,1 +1,1 @@
-Welcome to the getting-started wiki!
+The start up goal of this wiki is to try and capture the collective wisdom of our Volunteer membership.  As we are a multi-discipline membership learning about terms of art and the how's, what" and why" of each will assist in our ability to self-organize and collaborate more effectively.  
