@@ -1,0 +1,1 @@
+Trying to learn the operating and funding model to create a sustainable HackforLA organization
