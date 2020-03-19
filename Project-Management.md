@@ -1,0 +1,1 @@
+To share about Classical and contemporary methods and techniques under the umbrella of Project Management
